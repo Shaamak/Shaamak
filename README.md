@@ -89,8 +89,8 @@ export default shaamak;
 | 🚀 [**Startup-Simulation**](https://github.com/Shaamak/Startup-Simulation) | AI Startup Simulator. A full-stack SaaS where you found a virtual startup and an AI engine simulates customers, MRR, churn, competitors and funding rounds (seed → IPO), streamed live over WebSockets | `Next.js` `TypeScript` `Express` `FastAPI` `PostgreSQL` `Redis` `Docker` |
 
 <p align="center">
-  <a href="https://github.com/Shaamak/AI-NIDS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Shaamak&repo=AI-NIDS&theme=tokyonight&hide_border=true&v=2" alt="AI-NIDS" /></a>
-  <a href="https://github.com/Shaamak/Startup-Simulation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Shaamak&repo=Startup-Simulation&theme=tokyonight&hide_border=true&v=2" alt="Startup-Simulation" /></a>
+  <a href="https://github.com/Shaamak/AI-NIDS"><img src="./profile/pin-ai-nids.svg" alt="AI-NIDS" /></a>
+  <a href="https://github.com/Shaamak/Startup-Simulation"><img src="./profile/pin-startup-simulation.svg" alt="Startup-Simulation" /></a>
 </p>
 
 </details>
@@ -112,8 +112,8 @@ export default shaamak;
 ## 📊 Telemetry
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Shaamak&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shaamak&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="170" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="170" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -121,12 +121,13 @@ export default shaamak;
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shaamak&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+  <img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Activity graph" />
 </p>
+
+<p align="center"><sub>⚙️ Cards are self-generated daily by GitHub Actions.</sub></p>
 
 ---
 
-<!-- SNAKE HIDDEN until GitHub Actions works again (account billing lock). Remove this comment line and the matching END line to show it.
 ## 🐍 Contribution snake
 
 <p align="center">
@@ -138,7 +139,6 @@ export default shaamak;
 </p>
 
 ---
-END SNAKE HIDDEN -->
 
 ## 📡 $ ping Shaamak
 
